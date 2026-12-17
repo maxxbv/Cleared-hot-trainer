@@ -2,16 +2,16 @@
 
 Plugin experimental single-player para Cleared Hot, Windows x64, Unity IL2CPP, BepInEx 6 e HarmonyX. Projeto independente e não oficial, sem vínculo com os desenvolvedores do jogo. Não inclui multiplayer ou evasão de anticheat.
 
-**0.1.1-alpha: atualização para Unity 6000.3.28f1 (07/11/2026). Validação desta atualização em docs/UPDATE-20261107.md.**
+**0.1.2-alpha: atualização para Unity 6000.3.28f1 (17/12/2026). Validação desta atualização em docs/UPDATE-20261217.md.**
 
 ## Funcionalidades
 
 | Recurso | Estado do código | Teste no jogo |
 |---|---|---|
-| God Mode automático | Intercepta dano, reduções de saúde e destruição identificada, somente do jogador | Pendente |
-| Infinite Ammo automático | Inventário genérico de munição e disponibilidade de minigun/mísseis equipados | Pendente |
-| No Overheat automático | Classe real HeloDeviceMinigun | Pendente |
-| Ativação sem teclas/menus | Três opções true por padrão; configurações existentes respeitadas | Pendente |
+| God Mode automático | Intercepta dano, reduções de saúde e destruição identificada, somente do jogador | Confirmado pelo usuário na 0.1.2-alpha |
+| Infinite Ammo automático | Inventário genérico de munição e disponibilidade de minigun/mísseis equipados | Confirmado pelo usuário na 0.1.2-alpha |
+| No Overheat automático | Classe real HeloDeviceMinigun | Confirmado pelo usuário na 0.1.2-alpha |
+| Ativação sem teclas/menus | Três opções true por padrão; configurações existentes respeitadas | Confirmado pelo usuário na 0.1.2-alpha |
 
 Compilação e testes estáticos não comprovam detours nativos ou gameplay. Veja [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
@@ -19,7 +19,7 @@ Compilação e testes estáticos não comprovam detours nativos ou gameplay. Vej
 
 Windows 11 x64, PowerShell 7, Git e SDK .NET 8.0.427 (global.json). Plugin net6.0; testes net8.0. .NET 6 está fora de suporte: atualizar o runtime exige verificar a compatibilidade do loader.
 
-Build completo requer wrappers interop locais desta versão do jogo e referências públicas BepInEx/Il2CppInterop. Não estão no repositório. Para executar, é necessário um loader compatível com Unity 6000.3.28f1/metadata 39; as bibliotecas exatas e os resultados estão documentados em [UPDATE-20261107.md](docs/UPDATE-20261107.md).
+Build completo requer wrappers interop locais desta versão do jogo e referências públicas BepInEx/Il2CppInterop. Não estão no repositório. Para executar, é necessário um loader compatível com Unity 6000.3.28f1/metadata 39; as bibliotecas exatas e os resultados estão documentados em [UPDATE-20261217.md](docs/UPDATE-20261217.md).
 
 ~~~powershell
 # Compila testes e o mesmo ProtectionPolicy.cs usado em produção; não compila o plugin
@@ -34,7 +34,7 @@ Build completo requer wrappers interop locais desta versão do jogo e referênci
 ./scripts/package.ps1 -SkipBuild
 ~~~
 
-Para outras pastas, usar -GameReferencePath, -BepInExCorePath e -InteropReferencePath em build.ps1/package.ps1. Os defaults work/interop-20261107/generated e work/tools/bepinex-791/BepInEx/core usam o ambiente analisado; um clone novo não contém referências. Veja [DEVELOPMENT.md](DEVELOPMENT.md).
+Para outras pastas, usar -GameReferencePath, -BepInExCorePath e -InteropReferencePath em build.ps1/package.ps1. Os defaults work/interop-20261217/generated e work/tools/bepinex-791/BepInEx/core usam o ambiente analisado; um clone novo não contém referências. Veja [DEVELOPMENT.md](DEVELOPMENT.md).
 
 A DLL mantém o nome ClearedHot.LocalAssist.dll e o identificador local.clearedhot.assist para compatibilidade.
 

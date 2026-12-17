@@ -8,7 +8,7 @@ using HarmonyLib;
 
 namespace ClearedHot.LocalAssist;
 
-[BepInPlugin(Id, "Cleared Hot Trainer", "0.1.1-alpha")]
+[BepInPlugin(Id, "Cleared Hot Trainer", "0.1.2-alpha")]
 public sealed class Plugin : BasePlugin
 {
     public const string Id = "local.clearedhot.assist";
@@ -44,8 +44,8 @@ public sealed class Plugin : BasePlugin
     {
         var expected = new Dictionary<string, string>
         {
-            ["GameAssembly.dll"] = "391678F4EE191CE0498BD99CBC7DD67AC6D3DC665B061EDFAAFAE5F71B7EE82C",
-            ["ClearedHot_Data/il2cpp_data/Metadata/global-metadata.dat"] = "F8F2D2BD90507D1EFF601988596178C3DD3CFF2E61F2F652D3531BD25F71D06D"
+            ["GameAssembly.dll"] = "4A3CAE791E291252FAD296E7910310591623131DAAC812F0752C90BF12FD9918",
+            ["ClearedHot_Data/il2cpp_data/Metadata/global-metadata.dat"] = "AF853EDA39EABC3A59793862D2110A59F48259E74BD6C230B5127E1146EB0BA7"
         };
         foreach (var pair in expected)
         {

@@ -2,6 +2,10 @@
 
 Seguindo [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e [Semantic Versioning](https://semver.org/).
 
+## [0.1.2-alpha] — 2026-12-17
+
+- Atualiza os hashes de compatibilidade e recompila com os wrappers gerados após a atualização do jogo.
+
 ## [0.1.1-alpha] — 2026-11-07
 
 - Atualiza os hashes aceitos para os binários analisados após a atualização do jogo.

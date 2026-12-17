@@ -21,3 +21,7 @@ Publicação pública de código e documentação autorizada em 19/11/2026: http
 ## Licença — 19/11/2026
 
 Código próprio e documentação sob MIT (LICENSE), com os avisos originais de ausência de garantia e limitação de responsabilidade. Sem SLA ou compromisso de manutenção contínua. Direitos/licenças do jogo e de dependências externas preservados.
+
+## Atualização de 17/12/2026
+
+A 0.1.2-alpha foi instalada para os novos hashes do jogo. O loader regenerou o interop com Unity 6000.3.28f1. O log confirmou os 17 patches e as três opções ativas. O usuário confirmou o funcionamento dos três recursos na 0.1.2-alpha. Consulte docs/UPDATE-20261217.md.

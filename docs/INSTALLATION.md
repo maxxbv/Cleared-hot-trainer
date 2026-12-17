@@ -1,6 +1,6 @@
-# Instalação — Cleared Hot Trainer 0.1.1-alpha
+# Instalação — Cleared Hot Trainer 0.1.2-alpha
 
-Atualização para a versão analisada em 07/11/2026: Unity 6000.3.28f1, IL2CPP x64, metadata 39. O instalador e o plugin verificam os hashes exatos de GameAssembly.dll e metadata. Outras atualizações são recusadas até nova análise. Ver UPDATE-20261107.md no repositório.
+Atualização para a versão analisada em 17/12/2026: Unity 6000.3.28f1, IL2CPP x64, metadata 39. O instalador e o plugin verificam os hashes exatos de GameAssembly.dll e metadata. Outras atualizações são recusadas até nova análise. Ver UPDATE-20261217.md no repositório.
 
 ## Loader e bibliotecas
 
@@ -10,7 +10,7 @@ O servidor oficial do BepInEx retornou 404 para 6000.3.28.zip. Nesta máquina, o
 
 ## Instalação e atualização
 
-Feche o jogo. Mantenha o pacote extraído fora da instalação Steam. Faça backup verificado antes de alterar a instalação. Para atualizar a 0.1.0, use primeiro o Uninstall.ps1 do pacote antigo com seu install-state.json; preserve os backups e o registro antigo. Não restaure binários antigos sobre o jogo atualizado.
+Feche o jogo. Mantenha o pacote extraído fora da instalação Steam. Faça backup verificado antes de alterar a instalação. Para atualizar a 0.1.1, use primeiro o Uninstall.ps1 do pacote antigo com seu install-state.json; preserve os backups e o registro antigo. Não restaure binários antigos sobre o jogo atualizado.
 
 No pacote novo:
 
@@ -21,7 +21,7 @@ No pacote novo:
 
 O instalador verifica o jogo, dependências e SHA256 do payload; faz backup verificado de GameAssembly.dll e global-metadata.dat fora do jogo e adiciona somente BepInEx/plugins/ClearedHot.LocalAssist/ClearedHot.LocalAssist.dll. Recusa sobrescrever DLL existente. Não execute como administrador sem necessidade nem altere Defender.
 
-Inicie pelo Steam. GodMode, InfiniteAmmo e NoOverheat são true por padrão, sem teclas; a configuração existente é preservada em BepInEx/config/local.clearedhot.assist.cfg. Diagnóstico em BepInEx/LogOutput.log. Conferir versão 0.1.1-alpha, hashes aceitos, 17 patches, opções true e aquisição do jogador. Registro de patches não comprova todos os efeitos em missão.
+Inicie pelo Steam. GodMode, InfiniteAmmo e NoOverheat são true por padrão, sem teclas; a configuração existente é preservada em BepInEx/config/local.clearedhot.assist.cfg. Diagnóstico em BepInEx/LogOutput.log. Conferir versão 0.1.2-alpha, hashes aceitos, 17 patches, opções true e aquisição do jogador. Registro de patches não comprova todos os efeitos em missão.
 
 ## Remoção
 
